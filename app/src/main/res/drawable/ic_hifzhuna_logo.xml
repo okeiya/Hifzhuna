@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sampul Luar Teal-600 dengan lekuk punggung bawah -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M25,46 L25,70 Q39,73 51,79 Q54,82 57,79 Q69,73 83,70 L83,46"
+        android:strokeWidth="3.2"
+        android:strokeColor="#0D9488"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Lapisan Halaman Tengah Slate-800 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,42 L29,67 Q42,69 54,76 M79,42 L79,67 Q66,69 54,76"
+        android:strokeWidth="2.5"
+        android:strokeColor="#1E293B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Halaman Dalam Kiri & Kanan Teal-500 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33,39 Q44,41 54,48 L54,73 Q44,65 33,63 Z M75,39 Q64,41 54,48 L54,73 Q64,65 75,63 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#14B8A6"
+        android:strokeLineJoin="round" />
+
+    <!-- Bintang Rub el Hizb 8 Sudut -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 L56.3,25.4 L59.7,25.4 L59.7,28.7 L62,31 L59.7,33.3 L59.7,36.7 L56.3,36.7 L54,39 L51.7,36.7 L48.3,36.7 L48.3,33.3 L46,31 L48.3,28.7 L48.3,25.4 L51.7,25.4 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#0D9488"
+        android:strokeLineJoin="miter" />
+</vector>
